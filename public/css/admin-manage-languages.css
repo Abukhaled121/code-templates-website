@@ -1,0 +1,56 @@
+/* Admin Manage Languages Styles */
+
+/* Breadcrumb */
+.breadcrumb-back {
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-back a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+/* Languages List Container */
+.languages-list-container {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+/* Language Item Card */
+.language-item-card {
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.language-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.language-item-info {
+    flex: 1;
+}
+
+.language-item-title {
+    margin: 0 0 0.5rem 0;
+}
+
+.language-item-description {
+    margin: 0;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.language-item-date {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+.language-item-actions {
+    display: flex;
+    gap: 0.5rem;
+} 

@@ -1,0 +1,64 @@
+/* Admin Manage Admins Styles */
+
+/* Breadcrumb */
+.breadcrumb-back {
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-back a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+/* Admins List Container */
+.admins-list-container {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+/* Admin Item Card */
+.admin-item-card {
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.admin-item-content {
+    flex: 1;
+}
+
+.admin-item-title {
+    margin: 0 0 0.5rem 0;
+    color: #667eea;
+}
+
+.admin-item-current {
+    background: #28a745;
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    margin-left: 0.5rem;
+}
+
+.admin-item-email {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.admin-item-date {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+.admin-item-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-left: 1rem;
+} 

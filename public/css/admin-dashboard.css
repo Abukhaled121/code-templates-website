@@ -1,0 +1,69 @@
+/* Admin Dashboard Styles */
+
+/* Quick Actions Section */
+.quick-actions-grid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+/* Recent Items Lists */
+.recent-items-container {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.recent-item {
+    border-bottom: 1px solid #eee;
+    padding: 1rem 0;
+}
+
+.recent-item-title {
+    margin: 0 0 0.5rem 0;
+}
+
+.recent-item-title a {
+    text-decoration: none;
+    color: #667eea;
+}
+
+.recent-item-meta {
+    margin: 0;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.recent-item-description {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.9rem;
+}
+
+.recent-item-date {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+/* System Information */
+.system-info-item h5 {
+    margin-bottom: 0.5rem;
+}
+
+.system-info-status {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.system-info-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.system-info-version {
+    font-weight: bold;
+}
+
+.system-info-login {
+    font-weight: bold;
+} 

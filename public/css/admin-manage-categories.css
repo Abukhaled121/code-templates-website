@@ -1,0 +1,50 @@
+/* Admin Manage Categories Styles */
+
+/* Breadcrumb */
+.breadcrumb-back {
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-back a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+/* Categories List Container */
+.categories-list-container {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+/* Category Item Card */
+.category-item-card {
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.category-item-content {
+    flex: 1;
+}
+
+.category-item-title {
+    margin: 0 0 0.5rem 0;
+    color: #667eea;
+}
+
+.category-item-date {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+.category-item-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-left: 1rem;
+} 

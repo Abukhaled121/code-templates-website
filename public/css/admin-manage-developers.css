@@ -1,0 +1,60 @@
+/* Admin Manage Developers Styles */
+
+/* Breadcrumb */
+.breadcrumb-back {
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-back a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+/* Developers List Container */
+.developers-list-container {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+/* Developer Item Card */
+.developer-item-card {
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.developer-item-content {
+    flex: 1;
+}
+
+.developer-item-title {
+    margin: 0 0 0.5rem 0;
+    color: #667eea;
+}
+
+.developer-item-email {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.developer-item-mobile {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.developer-item-date {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+.developer-item-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-left: 1rem;
+} 

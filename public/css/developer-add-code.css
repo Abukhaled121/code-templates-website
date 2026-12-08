@@ -1,0 +1,179 @@
+/* Developer Add Code Specific Styles */
+
+/* Breadcrumb */
+.breadcrumb-back {
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-back a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.breadcrumb-back a:hover {
+    text-decoration: underline;
+}
+
+/* Form Layout */
+.add-code-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+/* Guidelines Section */
+.guidelines-section {
+    margin-bottom: 2rem;
+}
+
+.guidelines-list {
+    margin: 1rem 0;
+    padding-left: 2rem;
+    line-height: 1.6;
+}
+
+.guidelines-list li {
+    margin-bottom: 0.5rem;
+}
+
+.guidelines-list strong {
+    color: #667eea;
+}
+
+.guidelines-note {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1rem;
+    color: #856404;
+}
+
+.guidelines-note strong {
+    color: #856404;
+}
+
+/* Form Section */
+.form-section {
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-control.textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-control.code-input {
+    font-family: 'Courier New', monospace;
+    min-height: 200px;
+    background-color: #f8f9fa;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Code Editor */
+.code-editor {
+    position: relative;
+}
+
+.code-editor .form-control {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+}
+
+.code-editor .form-control:focus {
+    background-color: #fff;
+    border-color: #667eea;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+/* Required Field Indicator */
+.required-field {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Form Validation */
+.form-control.error {
+    border-color: #dc3545;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .add-code-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .form-actions .btn {
+        width: 100%;
+    }
+    
+    .guidelines-list {
+        padding-left: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .guidelines-list {
+        padding-left: 1rem;
+    }
+    
+    .form-control {
+        padding: 0.5rem;
+    }
+    
+    .code-editor .form-control {
+        font-size: 0.8rem;
+    }
+} 
